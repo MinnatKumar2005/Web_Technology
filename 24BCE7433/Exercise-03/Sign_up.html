@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up Form</title>
+    <link rel="stylesheet" href="Sign_up.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>Sign Up</h2>
+
+        <form>
+
+            <fieldset>
+                <legend>1 Your Basic Info</legend>
+
+                <label>Name:</label>
+                <input type="text" name="name">
+
+                <label>Email:</label>
+                <input type="email" name="email">
+
+                <label>Password:</label>
+                <input type="password" name="password">
+
+                <label>Age:</label>
+
+                <div class="radio">
+                    <input type="radio" name="age" value="under13">
+                    Under 13
+                </div>
+
+                <div class="radio">
+                    <input type="radio" name="age" value="over13">
+                    Over 13
+                </div>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>2 Your Profile</legend>
+
+                <label>Bio:</label>
+                <textarea name="bio" rows="3"></textarea>
+
+                <label>Job Role:</label>
+                <select name="job">
+                    <option>Front-End Developer</option>
+                    <option>Back-End Developer</option>
+                    <option>Full Stack Developer</option>
+                    <option>Designer</option>
+                </select>
+
+                <label>Interests:</label>
+
+                <div class="check">
+                    <input type="checkbox" name="interest" value="development">
+                    Development
+                </div>
+
+                <div class="check">
+                    <input type="checkbox" name="interest" value="design">
+                    Design
+                </div>
+
+                <div class="check">
+                    <input type="checkbox" name="interest" value="business">
+                    Business
+                </div>
+
+            </fieldset>
+
+            <button type="submit">Sign Up</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

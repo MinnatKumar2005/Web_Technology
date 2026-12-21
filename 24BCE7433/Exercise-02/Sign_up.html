@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up Form</title>
+</head>
+<body>
+
+    <fieldset style="width: 300px; margin: auto;">
+
+        <h2 align="center">Sign Up</h2>
+
+        <form>
+
+            <fieldset>
+                <legend>1 Your Basic Info</legend>
+
+                <p>
+                    <label>Name:</label><br>
+                    <input type="text" name="name">
+                </p>
+
+                <p>
+                    <label>Email:</label><br>
+                    <input type="email" name="email">
+                </p>
+
+                <p>
+                    <label>Password:</label><br>
+                    <input type="password" name="password">
+                </p>
+
+                <p>
+                    <label>Age:</label><br>
+                    <input type="radio" name="age" value="under13">
+                    Under 13<br>
+
+                    <input type="radio" name="age" value="over13">
+                    Over 13
+                </p>
+
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>2 Your Profile</legend>
+
+                <p>
+                    <label>Bio:</label><br>
+                    <textarea name="bio" rows="3" cols="35"></textarea>
+                </p>
+
+                <p>
+                    <label>Job Role:</label><br>
+                    <select name="job">
+                        <option>Front-End Developer</option>
+                        <option>Back-End Developer</option>
+                        <option>Full Stack Developer</option>
+                        <option>Designer</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label>Interests:</label><br>
+
+                    <input type="checkbox" name="interest" value="development">
+                    Development<br>
+
+                    <input type="checkbox" name="interest" value="design">
+                    Design<br>
+
+                    <input type="checkbox" name="interest" value="business">
+                    Business
+                </p>
+
+            </fieldset>
+
+            <br>
+
+            <input type="submit" value="Sign Up">
+
+        </form>
+
+    </fieldset>
+
+</body>
+</html>
